@@ -1,0 +1,16 @@
+{
+  "framework": "nextjs",
+  "regions": ["sin1"],
+  "functions": {
+    "src/app/api/**": {
+      "maxDuration": 15,
+      "memory": 512
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/expire-turns",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}
